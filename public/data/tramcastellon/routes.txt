@@ -219,6 +219,8 @@ route_id,agency_id,route_short_name,route_long_name,route_type
 2004504753,1932031151,L36,L36_San Gabriel - Universitat,3
 2004504754,1932031151,L38B,L38B_Platja de Sant Joan - Hospital de Sant Joan,3
 2921613753,2203539301,L14,L14_Finestrat - Calas - Salto del Agua,3
+2927195951,2203539301,L15A,L15A_Finestrat - Parques - Calas,3
+2927195952,2203539301,L15B,L15B_Finestrat - Calas,3
 2545581501,2545579951,L400a,L400a_Ademuz - València (a demanda entre Ademuz y Aras de los Olmos),3
 2100452963,2044020301,L489,L489_Pobla del Duc - Xàtiva,3
 2921613754,5025,L35,L35_Hospital de Sant Joan - Tángel,3
@@ -296,8 +298,5 @@ route_id,agency_id,route_short_name,route_long_name,route_type
 92591861,9259,L186A,València – Centre Penitenciari,3
 92591862,9259,L186B,València – Centre Penitenciari Pas per Universitat de València),3
 6020010,6020,C6,Alacant – Aeroport [2021],3
-6020021,6020,L2A,Alacant – Urbanova (per EUIPO y Av. Elx) [2021],3
-6020022,6020,L2B,Alacant – Urbanova (per Av. Elx) [2021],3
-6020023,6020,L2C,Alacant – Urbanova [2021],3
 9259280,9259,L280,València – Llombai,3
 9259281,9259,L281,"Valéncia – Parques Empresariales de Juna Carlos I, Norte y L Ermita",3
