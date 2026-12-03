@@ -221,13 +221,20 @@ route_id,agency_id,route_short_name,route_long_name,route_type
 2921613753,2203539301,L14,L14_Finestrat - Calas - Salto del Agua,3
 2927195951,2203539301,L15A,L15A_Finestrat - Parques - Calas,3
 2927195952,2203539301,L15B,L15B_Finestrat - Calas,3
+2927195953,2203539301,L16,L16_Hospital - Calas - Benidorm Centro - Guadalest,3
+2927195954,2203539301,L18,L18_Calas - Benidorm C- Fonts Algar,3
+2927195955,2203539301,L19,L19_Finestrat - Calas - La Vila Joiosa (instituts),3
 2545581501,2545579951,L400a,L400a_Ademuz - València (a demanda entre Ademuz y Aras de los Olmos),3
+2928169651,2203539301,L20,L20_Relleu - Sella - Vila Joiosa - Hospital,3
+2928169652,2203539301,L27,L27_La Nucia - Alfàs - Altea - Altea la Vella,3
+2928169653,2203539301,L30,L30_Racó de Loix - Benidorm C - P. Elx - Calas,3
 2100452963,2044020301,L489,L489_Pobla del Duc - Xàtiva,3
 2921613754,5025,L35,L35_Hospital de Sant Joan - Tángel,3
 2100452960,2044020301,L487b,L487b_Canals - Xàtiva (per Granja de la Costera),3
 2042522754,2042521951,L415a,L415a_Ayora - Requena - València (Zarra a demanda),3
 2100452961,2044020301,L488a,L488a_Benicolet - Xàtiva,3
 1980349062,1980348601,L377,L377_Altura - Segorbe - Soneja - Pl. Canet,3
+2928169654,2203539301,L31,L31_Racó de Loix - Albir - Altea,3
 1980349059,1980348601,L375a,L375a_Segorbe - Port de Sagunt per Petrés (Segart i Sot de Ferrer a demanda),3
 1980349060,1980348601,L375b,L375b_Segorbe - Port de Sagunt per Gilet (Segart y Sot de Ferrer a demanda),3
 2100452962,2044020301,L488b,L488b_Pinet - Xàtiva,3
