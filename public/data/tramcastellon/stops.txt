@@ -562,11 +562,14 @@ stop_id,stop_name,stop_lat,stop_lon
 5015140111,Sant Josep - Ermita I,38.4813469186,-0.4198857762
 51040400106,"Ctra Algimia, 19 - Peñalba (a demanda)",39.863028792948874,-0.4770498119187128
 17110310116,"Av. Europa, 94 front",38.579524,-0.073156
+17110520103,"Pda. Torrent, 15",38.619749,-0.133312
+17110520216,"Pda. Torrent, 20",38.620069,-0.133492
 58020042101,"Ps. Cañar, 4 (a demanda)",39.870977,-0.410486
 5015160103,"C. Cavaller Merita, 3",38.689934134,-0.4769857327
 58020042102,"C. Calvario, 8 (a demanda)",39.862519,-0.457622
 58020042105,"C. Fray Luís Amigó, 18 - IES Cueva Santa (a demanda)",39.848078,-0.489014
 58020042106,Av. Constitución - IES Alto Palancia (a demanda),39.842688,-0.491
+17110520218,"Ctra. Alacant, 56 front",38.646818,-0.121342
 58020042202,"C. Fray Luís Amigó, 17 - IES Cueva Santa (a demanda)",39.848066,-0.488863
 58020042205,"C. Calvario, 15 (a demanda)",39.862458,-0.457637
 58020050102,"C. Valencia, 2",40.063792,-0.608284

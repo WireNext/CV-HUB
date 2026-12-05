@@ -229,6 +229,7 @@ route_id,agency_id,route_short_name,route_long_name,route_type
 2928169652,2203539301,L27,L27_La Nucia - Alfàs - Altea - Altea la Vella,3
 2928169653,2203539301,L30,L30_Racó de Loix - Benidorm C - P. Elx - Calas,3
 2930121151,2203539301,L50,L50_Benidorm Centro - Albir - Alfás,3
+2930121152,2203539301,L52,L52_Callosa - Polop - Nucia - Benidorm Centre,3
 2100452963,2044020301,L489,L489_Pobla del Duc - Xàtiva,3
 2921613754,5025,L35,L35_Hospital de Sant Joan - Tángel,3
 2100452960,2044020301,L487b,L487b_Canals - Xàtiva (per Granja de la Costera),3
