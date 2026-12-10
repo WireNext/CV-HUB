@@ -582,6 +582,7 @@ stop_id,stop_name,stop_lat,stop_lon
 58020050202,"Av. Sierra Espadán, 36 front (CEIP Pintor Camarón)",39.851829,-0.48231
 58020050212,"Pl. Ayuntamiento, 15",40.058656,-0.646361
 58020050213,"C. Valencia, 2 front",40.063795,-0.608390
+17110540112,"N-332A km 140,8 asc - Playa Torres",38.520261,-0.201895
 58020061101,"Pl. Ayuntamiento, 3 (a demanda)",39.851695,-0.714627
 58020050114,Segorbe - ADIF,39.846984,-0.482536
 58020061205,"Av. Río Palancia, 3",39.899989,-0.658126
@@ -590,6 +591,7 @@ stop_id,stop_name,stop_lat,stop_lon
 5252020105,"Av. Picassent, 13",39.364492,-0.446548
 5252040105,"Av. Reis Catòlics, 1",39.366014,-0.410032
 5252040135,"Av. Dr. Tomás Sala, 39",39.446825,-0.387044
+17110540233,"N-332A km 140,8 asc - Poligono PP33",38.520645,-0.202189
 5252040211,"Av. Dr. Tomás Sala, 39 front",39.446398,-0.387033
 58020061206,"Aldea Las Ventas, 6",39.903812,-0.698308
 5015160104,"Av. País Valencià, 44",38.6962839991,-0.477002

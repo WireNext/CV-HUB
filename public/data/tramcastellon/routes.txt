@@ -230,6 +230,7 @@ route_id,agency_id,route_short_name,route_long_name,route_type
 2928169653,2203539301,L30,L30_Racó de Loix - Benidorm C - P. Elx - Calas,3
 2930121151,2203539301,L50,L50_Benidorm Centro - Albir - Alfás,3
 2930121152,2203539301,L52,L52_Callosa - Polop - Nucia - Benidorm Centre,3
+2936230551,2203539301,L53,L53_Callosa - Polop - La Nucia - Hospital,3
 2100452963,2044020301,L489,L489_Pobla del Duc - Xàtiva,3
 2921613754,5025,L35,L35_Hospital de Sant Joan - Tángel,3
 2100452960,2044020301,L487b,L487b_Canals - Xàtiva (per Granja de la Costera),3
@@ -241,6 +242,7 @@ route_id,agency_id,route_short_name,route_long_name,route_type
 1980349060,1980348601,L375b,L375b_Segorbe - Port de Sagunt per Gilet (Segart y Sot de Ferrer a demanda),3
 2100452962,2044020301,L488b,L488b_Pinet - Xàtiva,3
 2545583951,2545579951,L400c,L400c_Tuéjar - València,3
+2936230552,2203539301,L54,L54_Vila Joiosa - Hospital - Benidorm C - EEAA,3
 2545583952,2545579951,L400d,L400d_Aras de los Olmos - València,3
 2100452955,2044020301,L481c*,L481c*_Atzeneta d'Albaida - Ontinyent,3
 2545581502,2545579951,L400b,L400b_Villar del Arzobispo - València,3
