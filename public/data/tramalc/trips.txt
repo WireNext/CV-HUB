@@ -1713,6 +1713,505 @@ A9-33-50,1207,926767,Dénia,22
 A9-39-33,1207,926965,Benidorm,21
 A9-33-39,1207,926768,Garganes,22
 A9-50-33,1207,926966,Benidorm,21
+A1-17-33,1209,927466,Benidorm,2
+A1-17-2,1209,927716,Alicante - Luceros,1
+A1-2-33,1209,927467,Benidorm,2
+A1-17-2,1209,927717,Alicante - Luceros,1
+A1-2-33,1209,927468,Benidorm,2
+A1-17-2,1209,927718,Alicante - Luceros,1
+A1-2-125,1209,927469,Benidorm Intermodal,2
+A1-17-2,1209,927719,Alicante - Luceros,1
+A1-2-33,1209,927470,Benidorm,2
+A1-17-2,1209,927720,Alicante - Luceros,1
+A1-2-125,1209,927471,Benidorm Intermodal,2
+A1-33-2,1209,927721,Alicante - Luceros,1
+A1-2-33,1209,927472,Benidorm,2
+A1-33-2,1209,927722,Alicante - Luceros,1
+A1-2-33,1209,927473,Benidorm,2
+A1-33-2,1209,927723,Alicante - Luceros,1
+A1-2-33,1209,927474,Benidorm,2
+A1-125-2,1209,927724,Alicante - Luceros,1
+A1-2-33,1209,927475,Benidorm,2
+A1-33-2,1209,927725,Alicante - Luceros,1
+A1-2-33,1209,927476,Benidorm,2
+A1-125-2,1209,927726,Alicante - Luceros,1
+A1-2-33,1209,927477,Benidorm,2
+A1-33-2,1209,927727,Alicante - Luceros,1
+A1-2-33,1209,927478,Benidorm,2
+A1-33-2,1209,927728,Alicante - Luceros,1
+A1-2-33,1209,927479,Benidorm,2
+A1-33-2,1209,927729,Alicante - Luceros,1
+A1-2-33,1209,927480,Benidorm,2
+A1-33-2,1209,927730,Alicante - Luceros,1
+A1-2-125,1209,927481,Benidorm Intermodal,2
+A1-33-2,1209,927731,Alicante - Luceros,1
+A1-2-33,1209,927482,Benidorm,2
+A1-33-2,1209,927732,Alicante - Luceros,1
+A1-2-125,1209,927483,Benidorm Intermodal,2
+A1-33-2,1209,927733,Alicante - Luceros,1
+A1-2-33,1209,927484,Benidorm,2
+A1-33-2,1209,927734,Alicante - Luceros,1
+A1-2-33,1209,927485,Benidorm,2
+A1-33-2,1209,927735,Alicante - Luceros,1
+A1-2-33,1209,927486,Benidorm,2
+A1-125-2,1209,927736,Alicante - Luceros,1
+A1-2-33,1209,927487,Benidorm,2
+A1-33-2,1209,927737,Alicante - Luceros,1
+A1-2-33,1209,927488,Benidorm,2
+A1-125-2,1209,927738,Alicante - Luceros,1
+A1-2-33,1209,927489,Benidorm,2
+A1-33-2,1209,927739,Alicante - Luceros,1
+A1-2-33,1209,927490,Benidorm,2
+A1-33-2,1209,927740,Alicante - Luceros,1
+A1-2-125,1209,927491,Benidorm Intermodal,2
+A1-33-2,1209,927741,Alicante - Luceros,1
+A1-2-33,1209,927492,Benidorm,2
+A1-33-2,1209,927742,Alicante - Luceros,1
+A1-2-125,1209,927493,Benidorm Intermodal,2
+A1-33-2,1209,927743,Alicante - Luceros,1
+A1-2-33,1209,927494,Benidorm,2
+A1-33-2,1209,927744,Alicante - Luceros,1
+A1-2-33,1209,927495,Benidorm,2
+A1-33-2,1209,927745,Alicante - Luceros,1
+A1-2-33,1209,927496,Benidorm,2
+A1-125-2,1209,927746,Alicante - Luceros,1
+A1-2-33,1209,927497,Benidorm,2
+A1-33-2,1209,927747,Alicante - Luceros,1
+A1-2-33,1209,927498,Benidorm,2
+A1-125-2,1209,927748,Alicante - Luceros,1
+A1-2-33,1209,927499,Benidorm,2
+A1-33-2,1209,927749,Alicante - Luceros,1
+A1-2-33,1209,927500,Benidorm,2
+A1-33-2,1209,927750,Alicante - Luceros,1
+A1-2-17,1209,927501,El Campello,2
+A1-33-2,1209,927751,Alicante - Luceros,1
+A1-33-2,1209,927752,Alicante - Luceros,1
+A1-2-33,1209,927502,Benidorm,2
+A1-33-2,1209,927753,Alicante - Luceros,1
+A1-33-2,1209,927754,Alicante - Luceros,1
+A1-33-2,1209,927755,Alicante - Luceros,1
+A1-33-2,1209,927756,Alicante - Luceros,1
+A2-2-124,1209,927503,Sant Vicent del Raspeig,24
+A2-124-2,1209,927757,Alicante - Luceros,23
+A2-2-124,1209,927504,Sant Vicent del Raspeig,24
+A2-124-2,1209,927758,Alicante - Luceros,23
+A2-2-124,1209,927505,Sant Vicent del Raspeig,24
+A2-124-2,1209,927759,Alicante - Luceros,23
+A2-2-124,1209,927506,Sant Vicent del Raspeig,24
+A2-124-2,1209,927760,Alicante - Luceros,23
+A2-2-124,1209,927507,Sant Vicent del Raspeig,24
+A2-124-2,1209,927761,Alicante - Luceros,23
+A2-2-124,1209,927508,Sant Vicent del Raspeig,24
+A2-124-2,1209,927762,Alicante - Luceros,23
+A2-2-124,1209,927509,Sant Vicent del Raspeig,24
+A2-124-2,1209,927763,Alicante - Luceros,23
+A2-2-124,1209,927510,Sant Vicent del Raspeig,24
+A2-124-2,1209,927764,Alicante - Luceros,23
+A2-2-124,1209,927511,Sant Vicent del Raspeig,24
+A2-124-2,1209,927765,Alicante - Luceros,23
+A2-124-2,1209,927766,Alicante - Luceros,23
+A2-2-124,1209,927513,Sant Vicent del Raspeig,24
+A2-124-2,1209,927767,Alicante - Luceros,23
+A2-2-124,1209,927514,Sant Vicent del Raspeig,24
+A2-124-2,1209,927768,Alicante - Luceros,23
+A2-2-124,1209,927515,Sant Vicent del Raspeig,24
+A2-124-2,1209,927769,Alicante - Luceros,23
+A2-2-124,1209,927516,Sant Vicent del Raspeig,24
+A2-124-2,1209,927770,Alicante - Luceros,23
+A2-2-124,1209,927517,Sant Vicent del Raspeig,24
+A2-124-2,1209,927771,Alicante - Luceros,23
+A2-2-124,1209,927518,Sant Vicent del Raspeig,24
+A2-124-2,1209,927772,Alicante - Luceros,23
+A2-2-124,1209,927519,Sant Vicent del Raspeig,24
+A2-124-2,1209,927773,Alicante - Luceros,23
+A2-2-124,1209,927520,Sant Vicent del Raspeig,24
+A2-124-2,1209,927774,Alicante - Luceros,23
+A2-2-124,1209,927521,Sant Vicent del Raspeig,24
+A2-124-2,1209,927775,Alicante - Luceros,23
+A2-2-124,1209,927522,Sant Vicent del Raspeig,24
+A2-124-2,1209,927776,Alicante - Luceros,23
+A2-2-124,1209,927523,Sant Vicent del Raspeig,24
+A2-124-2,1209,927777,Alicante - Luceros,23
+A2-2-124,1209,927524,Sant Vicent del Raspeig,24
+A2-124-2,1209,927778,Alicante - Luceros,23
+A2-2-124,1209,927525,Sant Vicent del Raspeig,24
+A2-124-2,1209,927779,Alicante - Luceros,23
+A2-2-124,1209,927526,Sant Vicent del Raspeig,24
+A2-124-2,1209,927780,Alicante - Luceros,23
+A2-2-124,1209,927527,Sant Vicent del Raspeig,24
+A2-124-2,1209,927781,Alicante - Luceros,23
+A2-2-124,1209,927528,Sant Vicent del Raspeig,24
+A2-124-2,1209,927782,Alicante - Luceros,23
+A2-2-124,1209,927529,Sant Vicent del Raspeig,24
+A2-124-2,1209,927783,Alicante - Luceros,23
+A2-2-124,1209,927530,Sant Vicent del Raspeig,24
+A2-124-2,1209,927784,Alicante - Luceros,23
+A2-2-124,1209,927531,Sant Vicent del Raspeig,24
+A2-124-2,1209,927785,Alicante - Luceros,23
+A2-2-124,1209,927532,Sant Vicent del Raspeig,24
+A2-124-2,1209,927786,Alicante - Luceros,23
+A2-2-124,1209,927533,Sant Vicent del Raspeig,24
+A2-124-2,1209,927787,Alicante - Luceros,23
+A2-2-124,1209,927534,Sant Vicent del Raspeig,24
+A2-124-2,1209,927788,Alicante - Luceros,23
+A2-2-124,1209,927535,Sant Vicent del Raspeig,24
+A2-124-2,1209,927789,Alicante - Luceros,23
+A2-2-124,1209,927536,Sant Vicent del Raspeig,24
+A2-124-2,1209,927790,Alicante - Luceros,23
+A2-2-124,1209,927537,Sant Vicent del Raspeig,24
+A2-124-2,1209,927791,Alicante - Luceros,23
+A2-2-124,1209,927538,Sant Vicent del Raspeig,24
+A2-124-2,1209,927792,Alicante - Luceros,23
+A2-2-124,1209,927539,Sant Vicent del Raspeig,24
+A2-124-2,1209,927793,Alicante - Luceros,23
+A2-2-124,1209,927540,Sant Vicent del Raspeig,24
+A2-124-2,1209,927794,Alicante - Luceros,23
+A2-2-124,1209,927541,Sant Vicent del Raspeig,24
+A2-124-2,1209,927795,Alicante - Luceros,23
+A2-2-124,1209,927542,Sant Vicent del Raspeig,24
+A2-124-2,1209,927796,Alicante - Luceros,23
+A2-2-124,1209,927543,Sant Vicent del Raspeig,24
+A2-124-2,1209,927797,Alicante - Luceros,23
+A2-2-124,1209,927544,Sant Vicent del Raspeig,24
+A2-124-2,1209,927798,Alicante - Luceros,23
+A2-2-124,1209,927545,Sant Vicent del Raspeig,24
+A2-124-2,1209,927799,Alicante - Luceros,23
+A2-2-124,1209,927546,Sant Vicent del Raspeig,24
+A2-124-2,1209,927800,Alicante - Luceros,23
+A2-2-124,1209,927547,Sant Vicent del Raspeig,24
+A2-124-2,1209,927801,Alicante - Luceros,23
+A2-2-124,1209,927548,Sant Vicent del Raspeig,24
+A2-124-2,1209,927802,Alicante - Luceros,23
+A2-2-124,1209,927549,Sant Vicent del Raspeig,24
+A2-124-2,1209,927803,Alicante - Luceros,23
+A2-2-124,1209,927550,Sant Vicent del Raspeig,24
+A2-124-2,1209,927804,Alicante - Luceros,23
+A2-2-124,1209,927551,Sant Vicent del Raspeig,24
+A2-124-2,1209,927805,Alicante - Luceros,23
+A2-2-124,1209,927552,Sant Vicent del Raspeig,24
+A2-124-2,1209,927806,Alicante - Luceros,23
+A2-2-124,1209,927553,Sant Vicent del Raspeig,24
+A2-124-2,1209,927807,Alicante - Luceros,23
+A2-2-124,1209,927554,Sant Vicent del Raspeig,24
+A2-124-2,1209,927808,Alicante - Luceros,23
+A2-2-124,1209,927555,Sant Vicent del Raspeig,24
+A2-124-2,1209,927809,Alicante - Luceros,23
+A2-2-124,1209,927556,Sant Vicent del Raspeig,24
+A2-124-2,1209,927810,Alicante - Luceros,23
+A2-2-124,1209,927557,Sant Vicent del Raspeig,24
+A2-124-2,1209,927811,Alicante - Luceros,23
+A2-2-124,1209,927558,Sant Vicent del Raspeig,24
+A2-124-2,1209,927812,Alicante - Luceros,23
+A2-2-124,1209,927559,Sant Vicent del Raspeig,24
+A2-124-2,1209,927813,Alicante - Luceros,23
+A2-2-124,1209,927560,Sant Vicent del Raspeig,24
+A2-124-2,1209,927814,Alicante - Luceros,23
+A2-2-124,1209,927561,Sant Vicent del Raspeig,24
+A2-124-2,1209,927815,Alicante - Luceros,23
+A2-2-124,1209,927562,Sant Vicent del Raspeig,24
+A2-124-2,1209,927816,Alicante - Luceros,23
+A2-2-124,1209,927563,Sant Vicent del Raspeig,24
+A2-124-2,1209,927817,Alicante - Luceros,23
+A2-2-124,1209,927564,Sant Vicent del Raspeig,24
+A2-124-2,1209,927818,Alicante - Luceros,23
+A2-2-124,1209,927565,Sant Vicent del Raspeig,24
+A2-124-2,1209,927819,Alicante - Luceros,23
+A2-2-124,1209,927566,Sant Vicent del Raspeig,24
+A2-124-2,1209,927820,Alicante - Luceros,23
+A2-2-124,1209,927567,Sant Vicent del Raspeig,24
+A2-124-2,1209,927821,Alicante - Luceros,23
+A2-2-124,1209,927568,Sant Vicent del Raspeig,24
+A2-124-2,1209,927822,Alicante - Luceros,23
+A2-2-124,1209,927569,Sant Vicent del Raspeig,24
+A2-124-2,1209,927823,Alicante - Luceros,23
+A2-2-124,1209,927570,Sant Vicent del Raspeig,24
+A2-124-2,1209,927824,Alicante - Luceros,23
+A2-2-124,1209,927571,Sant Vicent del Raspeig,24
+A2-124-2,1209,927825,Alicante - Luceros,23
+A2-2-124,1209,927572,Sant Vicent del Raspeig,24
+A2-124-2,1209,927826,Alicante - Luceros,23
+A2-2-124,1209,927573,Sant Vicent del Raspeig,24
+A2-124-2,1209,927827,Alicante - Luceros,23
+A2-2-124,1209,927574,Sant Vicent del Raspeig,24
+A2-124-2,1209,927828,Alicante - Luceros,23
+A2-2-124,1209,927575,Sant Vicent del Raspeig,24
+A2-124-2,1209,927829,Alicante - Luceros,23
+A2-2-124,1209,927576,Sant Vicent del Raspeig,24
+A2-124-2,1209,927830,Alicante - Luceros,23
+A2-2-124,1209,927512,Sant Vicent del Raspeig,24
+A3-2-17,1209,927577,El Campello,6
+A3-17-2,1209,927831,Alicante - Luceros,5
+A3-2-17,1209,927578,El Campello,6
+A3-17-2,1209,927832,Alicante - Luceros,5
+A3-2-17,1209,927579,El Campello,6
+A3-17-2,1209,927833,Alicante - Luceros,5
+A3-2-17,1209,927580,El Campello,6
+A3-17-2,1209,927834,Alicante - Luceros,5
+A3-2-17,1209,927581,El Campello,6
+A3-17-2,1209,927835,Alicante - Luceros,5
+A3-2-17,1209,927582,El Campello,6
+A3-17-2,1209,927836,Alicante - Luceros,5
+A3-2-17,1209,927583,El Campello,6
+A3-17-2,1209,927837,Alicante - Luceros,5
+A3-2-17,1209,927584,El Campello,6
+A3-17-2,1209,927838,Alicante - Luceros,5
+A3-2-17,1209,927585,El Campello,6
+A3-17-2,1209,927839,Alicante - Luceros,5
+A3-2-17,1209,927586,El Campello,6
+A3-17-2,1209,927840,Alicante - Luceros,5
+A3-2-17,1209,927587,El Campello,6
+A3-17-2,1209,927841,Alicante - Luceros,5
+A3-2-17,1209,927588,El Campello,6
+A3-17-2,1209,927842,Alicante - Luceros,5
+A3-2-17,1209,927589,El Campello,6
+A3-17-2,1209,927843,Alicante - Luceros,5
+A3-2-17,1209,927590,El Campello,6
+A3-17-2,1209,927844,Alicante - Luceros,5
+A3-2-17,1209,927591,El Campello,6
+A3-17-2,1209,927845,Alicante - Luceros,5
+A3-2-17,1209,927592,El Campello,6
+A3-17-2,1209,927846,Alicante - Luceros,5
+A3-2-17,1209,927593,El Campello,6
+A3-17-2,1209,927847,Alicante - Luceros,5
+A3-2-17,1209,927594,El Campello,6
+A3-17-2,1209,927848,Alicante - Luceros,5
+A3-2-17,1209,927595,El Campello,6
+A3-17-2,1209,927849,Alicante - Luceros,5
+A3-2-17,1209,927596,El Campello,6
+A3-17-2,1209,927850,Alicante - Luceros,5
+A3-2-17,1209,927597,El Campello,6
+A3-17-2,1209,927851,Alicante - Luceros,5
+A3-2-17,1209,927598,El Campello,6
+A3-17-2,1209,927852,Alicante - Luceros,5
+A3-2-17,1209,927599,El Campello,6
+A3-17-2,1209,927853,Alicante - Luceros,5
+A3-2-17,1209,927600,El Campello,6
+A3-17-2,1209,927854,Alicante - Luceros,5
+A3-2-17,1209,927601,El Campello,6
+A3-17-2,1209,927855,Alicante - Luceros,5
+A3-2-17,1209,927602,El Campello,6
+A3-17-2,1209,927856,Alicante - Luceros,5
+A3-2-17,1209,927603,El Campello,6
+A3-17-2,1209,927857,Alicante - Luceros,5
+A3-2-17,1209,927604,El Campello,6
+A3-17-2,1209,927858,Alicante - Luceros,5
+A3-2-17,1209,927605,El Campello,6
+A3-17-2,1209,927859,Alicante - Luceros,5
+A3-2-17,1209,927606,El Campello,6
+A3-17-2,1209,927860,Alicante - Luceros,5
+A3-2-17,1209,927607,El Campello,6
+A3-17-2,1209,927861,Alicante - Luceros,5
+A3-2-17,1209,927608,El Campello,6
+A3-17-2,1209,927862,Alicante - Luceros,5
+A3-17-2,1209,927863,Alicante - Luceros,5
+A3-2-17,1209,927609,El Campello,6
+A3-17-2,1209,927864,Alicante - Luceros,5
+A3-2-17,1209,927610,El Campello,6
+A3-17-2,1209,927865,Alicante - Luceros,5
+A3-2-17,1209,927611,El Campello,6
+A3-17-2,1209,927866,Alicante - Luceros,5
+A3-17-2,1209,927867,Alicante - Luceros,5
+A3-2-17,1209,927613,El Campello,6
+A3-17-2,1209,927868,Alicante - Luceros,5
+A3-17-2,1209,927869,Alicante - Luceros,5
+A3-2-17,1209,927612,El Campello,6
+A3-17-2,1209,927870,Alicante - Luceros,5
+A3-2-17,1209,927614,El Campello,6
+A3-17-2,1209,927871,Alicante - Luceros,5
+A3-2-17,1209,927615,El Campello,6
+A3-17-2,1209,927872,Alicante - Luceros,5
+A3-2-17,1209,927616,El Campello,6
+A3-2-17,1209,927617,El Campello,6
+A3-2-17,1209,927618,El Campello,6
+A3-2-17,1209,927619,El Campello,6
+A3-2-17,1209,927620,El Campello,6
+A3-2-17,1209,927621,El Campello,6
+A3-2-17,1209,927622,El Campello,6
+A3-2-17,1209,927623,El Campello,6
+A4-2-110,1209,927624,Plaza La Coruña,25
+A4-110-2,1209,927873,Alicante - Luceros,27
+A4-2-110,1209,927625,Plaza La Coruña,25
+A4-110-2,1209,927874,Alicante - Luceros,27
+A4-2-110,1209,927626,Plaza La Coruña,25
+A4-110-2,1209,927875,Alicante - Luceros,27
+A4-2-110,1209,927627,Plaza La Coruña,25
+A4-110-2,1209,927876,Alicante - Luceros,27
+A4-2-110,1209,927628,Plaza La Coruña,25
+A4-110-2,1209,927877,Alicante - Luceros,27
+A4-2-110,1209,927629,Plaza La Coruña,25
+A4-110-2,1209,927878,Alicante - Luceros,27
+A4-2-110,1209,927630,Plaza La Coruña,25
+A4-110-2,1209,927879,Alicante - Luceros,27
+A4-2-110,1209,927631,Plaza La Coruña,25
+A4-110-2,1209,927880,Alicante - Luceros,27
+A4-2-110,1209,927632,Plaza La Coruña,25
+A4-110-2,1209,927881,Alicante - Luceros,27
+A4-2-110,1209,927633,Plaza La Coruña,25
+A4-110-2,1209,927882,Alicante - Luceros,27
+A4-2-110,1209,927634,Plaza La Coruña,25
+A4-110-2,1209,927883,Alicante - Luceros,27
+A4-2-110,1209,927635,Plaza La Coruña,25
+A4-110-2,1209,927884,Alicante - Luceros,27
+A4-2-110,1209,927636,Plaza La Coruña,25
+A4-110-2,1209,927885,Alicante - Luceros,27
+A4-2-110,1209,927637,Plaza La Coruña,25
+A4-110-2,1209,927886,Alicante - Luceros,27
+A4-2-110,1209,927638,Plaza La Coruña,25
+A4-110-2,1209,927887,Alicante - Luceros,27
+A4-2-110,1209,927639,Plaza La Coruña,25
+A4-110-2,1209,927888,Alicante - Luceros,27
+A4-2-110,1209,927640,Plaza La Coruña,25
+A4-110-2,1209,927889,Alicante - Luceros,27
+A4-2-110,1209,927641,Plaza La Coruña,25
+A4-110-2,1209,927890,Alicante - Luceros,27
+A4-2-110,1209,927642,Plaza La Coruña,25
+A4-110-2,1209,927891,Alicante - Luceros,27
+A4-2-110,1209,927643,Plaza La Coruña,25
+A4-110-2,1209,927892,Alicante - Luceros,27
+A4-2-110,1209,927644,Plaza La Coruña,25
+A4-110-2,1209,927893,Alicante - Luceros,27
+A4-2-110,1209,927645,Plaza La Coruña,25
+A4-110-2,1209,927894,Alicante - Luceros,27
+A4-2-110,1209,927646,Plaza La Coruña,25
+A4-110-2,1209,927895,Alicante - Luceros,27
+A4-2-110,1209,927647,Plaza La Coruña,25
+A4-110-2,1209,927896,Alicante - Luceros,27
+A4-2-110,1209,927648,Plaza La Coruña,25
+A4-110-2,1209,927897,Alicante - Luceros,27
+A4-2-110,1209,927649,Plaza La Coruña,25
+A4-110-2,1209,927898,Alicante - Luceros,27
+A4-2-110,1209,927650,Plaza La Coruña,25
+A4-110-2,1209,927899,Alicante - Luceros,27
+A4-2-110,1209,927651,Plaza La Coruña,25
+A4-110-2,1209,927900,Alicante - Luceros,27
+A4-2-110,1209,927652,Plaza La Coruña,25
+A4-110-2,1209,927901,Alicante - Luceros,27
+A4-2-110,1209,927653,Plaza La Coruña,25
+A4-110-2,1209,927902,Alicante - Luceros,27
+A4-2-110,1209,927654,Plaza La Coruña,25
+A4-110-2,1209,927903,Alicante - Luceros,27
+A4-2-110,1209,927655,Plaza La Coruña,25
+A4-110-2,1209,927904,Alicante - Luceros,27
+A4-2-110,1209,927656,Plaza La Coruña,25
+A4-110-2,1209,927905,Alicante - Luceros,27
+A4-2-110,1209,927657,Plaza La Coruña,25
+A4-110-2,1209,927906,Alicante - Luceros,27
+A4-2-110,1209,927658,Plaza La Coruña,25
+A4-110-2,1209,927907,Alicante - Luceros,27
+A4-2-110,1209,927659,Plaza La Coruña,25
+A4-110-2,1209,927908,Alicante - Luceros,27
+A4-2-110,1209,927660,Plaza La Coruña,25
+A4-110-2,1209,927909,Alicante - Luceros,27
+A4-2-110,1209,927661,Plaza La Coruña,25
+A4-110-2,1209,927910,Alicante - Luceros,27
+A4-2-110,1209,927662,Plaza La Coruña,25
+A4-110-2,1209,927911,Alicante - Luceros,27
+A4-2-110,1209,927663,Plaza La Coruña,25
+A4-110-2,1209,927912,Alicante - Luceros,27
+A4-2-110,1209,927664,Plaza La Coruña,25
+A4-110-2,1209,927913,Alicante - Luceros,27
+A5-101-110,1209,927665,Plaza La Coruña,29
+A5-17-101,1209,927914,Porta del Mar,28
+A5-101-110,1209,927666,Plaza La Coruña,29
+A5-17-101,1209,927915,Porta del Mar,28
+A5-101-110,1209,927667,Plaza La Coruña,29
+A5-110-101,1209,927916,Porta del Mar,28
+A5-101-110,1209,927668,Plaza La Coruña,29
+A5-110-101,1209,927917,Porta del Mar,28
+A5-101-110,1209,927669,Plaza La Coruña,29
+A5-110-101,1209,927918,Porta del Mar,28
+A5-101-110,1209,927670,Plaza La Coruña,29
+A5-110-101,1209,927919,Porta del Mar,28
+A5-101-110,1209,927671,Plaza La Coruña,29
+A5-110-101,1209,927920,Porta del Mar,28
+A5-101-110,1209,927672,Plaza La Coruña,29
+A5-110-101,1209,927921,Porta del Mar,28
+A5-101-110,1209,927673,Plaza La Coruña,29
+A5-110-101,1209,927922,Porta del Mar,28
+A5-101-110,1209,927674,Plaza La Coruña,29
+A5-110-101,1209,927923,Porta del Mar,28
+A5-101-110,1209,927675,Plaza La Coruña,29
+A5-110-101,1209,927924,Porta del Mar,28
+A5-101-110,1209,927676,Plaza La Coruña,29
+A5-110-101,1209,927925,Porta del Mar,28
+A5-101-110,1209,927677,Plaza La Coruña,29
+A5-110-101,1209,927926,Porta del Mar,28
+A5-101-110,1209,927678,Plaza La Coruña,29
+A5-110-101,1209,927927,Porta del Mar,28
+A5-101-110,1209,927679,Plaza La Coruña,29
+A5-110-101,1209,927928,Porta del Mar,28
+A5-101-110,1209,927680,Plaza La Coruña,29
+A5-110-101,1209,927929,Porta del Mar,28
+A5-101-110,1209,927681,Plaza La Coruña,29
+A5-110-101,1209,927930,Porta del Mar,28
+A5-101-110,1209,927682,Plaza La Coruña,29
+A5-110-101,1209,927931,Porta del Mar,28
+A5-101-110,1209,927683,Plaza La Coruña,29
+A5-110-101,1209,927932,Porta del Mar,28
+A5-101-110,1209,927684,Plaza La Coruña,29
+A5-110-101,1209,927933,Porta del Mar,28
+A5-101-110,1209,927685,Plaza La Coruña,29
+A5-110-101,1209,927934,Porta del Mar,28
+A5-101-110,1209,927686,Plaza La Coruña,29
+A5-110-101,1209,927935,Porta del Mar,28
+A5-101-110,1209,927687,Plaza La Coruña,29
+A5-110-101,1209,927936,Porta del Mar,28
+A5-101-110,1209,927688,Plaza La Coruña,29
+A5-110-101,1209,927937,Porta del Mar,28
+A5-101-110,1209,927689,Plaza La Coruña,29
+A5-110-101,1209,927938,Porta del Mar,28
+A5-101-110,1209,927690,Plaza La Coruña,29
+A5-110-101,1209,927939,Porta del Mar,28
+A5-101-110,1209,927691,Plaza La Coruña,29
+A5-110-101,1209,927940,Porta del Mar,28
+A5-101-110,1209,927692,Plaza La Coruña,29
+A5-110-101,1209,927941,Porta del Mar,28
+A5-101-110,1209,927693,Plaza La Coruña,29
+A5-110-101,1209,927942,Porta del Mar,28
+A5-101-110,1209,927694,Plaza La Coruña,29
+A5-110-101,1209,927943,Porta del Mar,28
+A5-101-17,1209,927695,El Campello,29
+A5-110-101,1209,927944,Porta del Mar,28
+A5-101-17,1209,927696,El Campello,29
+A5-110-101,1209,927945,Porta del Mar,28
+A9-33-50,1209,927697,Dénia,22
+A9-39-33,1209,927946,Benidorm,21
+A9-33-39,1209,927698,Garganes,22
+A9-50-33,1209,927947,Benidorm,21
+A9-33-50,1209,927699,Dénia,22
+A9-50-33,1209,927948,Benidorm,21
+A9-33-50,1209,927700,Dénia,22
+A9-50-33,1209,927949,Benidorm,21
+A9-33-50,1209,927701,Dénia,22
+A9-50-33,1209,927950,Benidorm,21
+A9-33-50,1209,927702,Dénia,22
+A9-50-33,1209,927951,Benidorm,21
+A9-33-50,1209,927703,Dénia,22
+A9-50-33,1209,927952,Benidorm,21
+A9-33-50,1209,927704,Dénia,22
+A9-50-33,1209,927953,Benidorm,21
+A9-33-50,1209,927705,Dénia,22
+A9-50-33,1209,927954,Benidorm,21
+A9-33-50,1209,927706,Dénia,22
+A9-50-33,1209,927955,Benidorm,21
+A9-33-50,1209,927707,Dénia,22
+A9-50-33,1209,927956,Benidorm,21
+A9-33-50,1209,927708,Dénia,22
+A9-50-33,1209,927957,Benidorm,21
+A9-33-50,1209,927709,Dénia,22
+A9-50-33,1209,927958,Benidorm,21
+A9-33-50,1209,927710,Dénia,22
+A9-50-33,1209,927959,Benidorm,21
+A9-33-50,1209,927711,Dénia,22
+A9-50-33,1209,927960,Benidorm,21
+A9-33-50,1209,927712,Dénia,22
+A9-50-33,1209,927961,Benidorm,21
+A9-33-50,1209,927713,Dénia,22
+A9-50-33,1209,927962,Benidorm,21
+A9-33-50,1209,927714,Dénia,22
+A9-39-33,1209,927963,Benidorm,21
+A9-33-39,1209,927715,Garganes,22
+A9-50-33,1209,927964,Benidorm,21
 A1-17-33,1257,971152,Benidorm,2
 A1-17-2,1257,971381,Alicante - Luceros,1
 A1-2-33,1257,971153,Benidorm,2

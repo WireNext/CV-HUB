@@ -603,10 +603,14 @@ stop_id,stop_name,stop_lat,stop_lon
 5107170117,Francesc Aragó - Hosteria,39.979713643,0.0190206507
 5256120117,"Av. Constitució, 127",39.491522,-0.374448
 5107170118,Francesc Aragó - Planetari,39.978930999,0.022739
+17110550101,"C. San Antonio, 50",38.684396,-0.270754
+17110550102,"C. Arriba, s.n - Abdet",38.692837,-0.258368
+17110550104,Aparcament Beniardà,38.682282,-0.216836
 5403010223,"Av. Europa, 21",38.574584,-0.079954
 5403110202,C. Bailen - Estació Joaquin Sorolla front,39.461168,-0.380859
 5403190204,"Av. País Valencià, 6",38.847604,0.007763
 5905020107,"Av. Alacant, 100",38.946129,-0.162289
+17100020103,"Pl. Constitució, 5",38.179684,-0.871106
 5256120118,"Av. Constitució, 41",39.487256,-0.37749
 5256120204,"C. Sagunt, 110",39.486295,-0.374724
 5256120210,"Av. Horta, 3 front - Port Saplaya",39.50804,-0.32253
@@ -615,6 +619,8 @@ stop_id,stop_name,stop_lat,stop_lon
 5256120217,C. Semillar - C. Xaloc,39.583096,-0.27526
 5256150105,C. Isla de Menorca - C. San Vicente,39.665958,-0.214555
 5256150109,"Av. Camp de Morvedre, 50-52",39.662669,-0.220135
+17100020203,"Av Pais Valenciano, 81",38.179748,-0.871169
+17100020204,"Ps. Estación Médico Manuel Samper, 25",38.122768,-0.876737
 5028010103,"Av. Masnou,9 (Parc de la Ermita)",38.643586477,0.0410776491
 5252060137,"Av. Gómez Ferrer, 51",39.426138,-0.391622
 5252060142,"C. València, 27 front",39.42475,-0.383069

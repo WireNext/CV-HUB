@@ -2,6 +2,7 @@ route_id,agency_id,route_short_name,route_long_name,route_type
 2890158711,2890155402,L5A,L5A_Torre de les Maçanes - Xixona - Hospital de Sant Joan (prolongació Alacant),3
 591000200,5910,L2,Cullera – Sueca – Algemesí,3
 5105040,5105,L4,Las Pobla Tornesa-Useras (paradas a demanda),3
+2937417201,2937416851,L1,L1_Orihuela - Alacant (directe),3
 5101010,5101,L1,Alcalà – Las fuentes - Cap i Corp,3
 5907010,5907,L1,L1_Otos – Gandia,3
 2843786501,2843785601,L1,L1_Alacant - València,3
@@ -48,6 +49,7 @@ route_id,agency_id,route_short_name,route_long_name,route_type
 10020015,1002,L1B1,L1B1_Vinaròs – Benicarló – Peníscola (per RENFE) (sin corte),3
 10020017,1002,L1B2,L1B2_Vinaròs – Benicarló – Peníscola (per RENFE) (con corte),3
 2551505856,2545579951,L405b,L405b_Marines - Llíria - Hospital de Llíria,3
+2937417202,2937416851,L2,L2_Orihuela - Aeroport,3
 2864046101,2864045001,L1,L1_Barx - Gandia,3
 590603,5906,L3,Riola – Algemesí – Guadassuar,3
 590604,5906,L4,Sollana – Alginet – Hospital Alzira,3
@@ -231,6 +233,7 @@ route_id,agency_id,route_short_name,route_long_name,route_type
 2930121151,2203539301,L50,L50_Benidorm Centro - Albir - Alfás,3
 2930121152,2203539301,L52,L52_Callosa - Polop - Nucia - Benidorm Centre,3
 2936230551,2203539301,L53,L53_Callosa - Polop - La Nucia - Hospital,3
+2937339001,2203539301,L55,L55_Confrides - Polop - Callosa d'en Sarrià,3
 2100452963,2044020301,L489,L489_Pobla del Duc - Xàtiva,3
 2921613754,5025,L35,L35_Hospital de Sant Joan - Tángel,3
 2100452960,2044020301,L487b,L487b_Canals - Xàtiva (per Granja de la Costera),3
@@ -245,6 +248,7 @@ route_id,agency_id,route_short_name,route_long_name,route_type
 2936230552,2203539301,L54,L54_Vila Joiosa - Hospital - Benidorm C - EEAA,3
 2545583952,2545579951,L400d,L400d_Aras de los Olmos - València,3
 2100452955,2044020301,L481c*,L481c*_Atzeneta d'Albaida - Ontinyent,3
+2937339002,2203539301,L56,L56_Tárbena - Bolluda - Calosa d'En Sarrià,3
 2545581502,2545579951,L400b,L400b_Villar del Arzobispo - València,3
 2076567803,2076567001,L360c,L360c_La Vall d'Uixó - Castelló de la Plana (fins UJI) Vila-Real solo hospital,3
 2111075851,2070900901,L425,L425_Camporrobles – Utiel,3
