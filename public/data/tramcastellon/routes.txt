@@ -31,8 +31,11 @@ route_id,agency_id,route_short_name,route_long_name,route_type
 2435797501,2435796601,L1,L1_Alcoi - Cocentaina - Muro de Alcoy,3
 590600200,5906,L2,Carcaixent – Alzira – Algemesí - València,3
 2844734851,2844733851,L1,L1_Simat de la Valldigna - Gandia,3
+2937417203,2937416851,L3,"L3_Orihuela - Universitat - Alacant  (per Redován, Callosa de Segura)",3
 100200103,1002,L1,Vinaròs – Benicarló – Peníscola (12-2021 a 09-2022),3
 5025510,2920633051,C51,C51_Mutxamel – Busot,3
+2937417206,2937416851,L6,L6_San Miguel de Salinas - Alacant (per Dolores i Catral),3
+2937417207,2937416851,L7,L7_Almoradí - Orihuela (per Redován i Callosa de Segura),3
 2438296401,2435796601,L5,L5_Banyeres de Mariola - Muro de Alcoi,3
 2438296402,2435796601,L6A,L6A_Muro de Alcoy - Planes,3
 2863103351,2863102451,L3,L3_Calp - Moraira - Teulada,3
@@ -67,6 +70,7 @@ route_id,agency_id,route_short_name,route_long_name,route_type
 2438296404,2435796601,L6C,"L6C_Muro de Alcoy - Planes (per Benimarfull, Benillup, Almudaina i Benialfaquí)",3
 2912998801,2912998251,L1A,L1A_Villena - Alacant,3
 2912998802,2912998251,L1B,L1B_Villena - Alacant (per Novelda i Aspe),3
+2937417204,2937416851,L4,L4_Orihuela - Hospital - Almoradí - Elx,3
 2912998803,2912998251,L2A,L2A_Petrer - Elda - Alacant,3
 2912998804,2912998251,L2B,L2B_Villena - Petrer - Elda - Alacant,3
 2912998805,2912998251,L3A,L3A_Monóver - Novelda - Alacant,3
@@ -82,6 +86,7 @@ route_id,agency_id,route_short_name,route_long_name,route_type
 2865013652,2865012901,L2,L2_Carcaixent - Alzira - Hospital - Algemesí,3
 59990010,5999,T1,UJI – Grau,3
 2883536251,2883534851,L1,L1_Orihuela - (Las Dayas a la demanda) - Guardamar del Segura,3
+2937417205,2937416851,L5,"L5_Orihuela - Elx (per Redován, Callosa de Segura, Albatera)",3
 2876829801,2876823551,L1,L1_Alberic - Valéncia,3
 2703103901,2703102101,L340a,"L340a_Onda – Castelló de la Plana (por Vila-real y Hospital de la Plana, fins UJI)",3
 2703103902,2703102101,L340b,"L340b_Onda – Castelló de la Plana (por Vila-real y Hospital de la Plana, fins Estació)",3
