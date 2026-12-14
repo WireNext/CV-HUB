@@ -142,4 +142,3 @@ stop_id,stop_name,stop_lat,stop_lon,zone_id
 196,Moreres,39.45015,-0.338408,A
 197,Natzaret,39.449889,-0.334674,A
 198,Font del Barranc,39.5168998,-0.4716618,A B
-100,Fira València,39.5041427612,-0.4254944324,A B
