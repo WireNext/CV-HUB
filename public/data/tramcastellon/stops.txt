@@ -680,10 +680,13 @@ stop_id,stop_name,stop_lat,stop_lon
 111000113,"C. Major, 116",39.544406,-0.345357
 111000114,"C. Major, 160",39.547108,-0.343836
 111000123,"Ctra. Barcelona, 46",39.62397,-0.303832
+17100080103,"Av. Presidente Adolfo Suarez, 2",38.104675,-0.738025
 111000207,Ctra. Barcelona - Av. Catalunya,39.623893,-0.304205
 111000209,"Av. dels Hostalets, 17",39.61475,-0.310589
 111000211,"Av. País Valencià, 4",39.581433,-0.325187
+17100080104,C. Rojales - Teatro Cardenal Belluga,38.112480,-0.721877
 111000213,"Av. Major, 146 front",39.574115,-0.329147
+17100080107,"C. Canal, s.n - Ciudad Quesada",38.060596,-0.716103
 111000215,"Av. Raval, 80",39.567385,-0.332903
 5028030127,"CV-746 km 8,9 asc",38.681922,0.119915
 5107170119,Av. Castalla 31,39.982002999,0.022042
@@ -708,6 +711,8 @@ stop_id,stop_name,stop_lat,stop_lon
 5104040101,"Av. València, 2 (a demanda)",39.9250171578,-0.4969130037
 5104040104,"Pl. del Palacio, 9 (a demanda)",39.90339537,-0.4560168834
 5025210231,"Av. La Goleta, 13",38.3626751559,-0.4261573925
+17100090109,"C. Federico García Lorca, 19 front",38.102011,-0.854870
+17100090211,"C. Federico García Lorca, 19",38.102079,-0.854831
 5403200110,"Av. Pais Valencià, 14",38.71629152,0.0573377
 5403200201,"Av. Pais Valencià, 14 front",38.716102,0.057413
 5025210232,"Av. La Goleta, 3",38.3626326529,-0.4297161246
@@ -725,7 +730,9 @@ stop_id,stop_name,stop_lat,stop_lon
 5025210138,"C. Jaume I, 32 front",38.4127835219,-0.4007920041
 5403140120,"Ctra. Callosa, 2",38.622846,-0.131799
 5403180105,"Av. Sant Pere, 17",38.570822,-0.077131
+17100080108,"Av. Antonio Quesada, 50 - EuroMarina",38.049901,-0.711672
 5025210208,"C Jaume I, 18",38.4139130632,-0.3977894343
+17100080202,"Av. Antonio Quesada, 50 front - EuroMarina",38.049972,-0.711478
 5025210141,"C. Sant Bartomeu, 12",38.420477155,-0.3921013233
 5102010105,"Av. Catalunya, 21",39.481284,-0.352439
 5102010106,"Av. Blasco Ibáñez, 15",39.478957,-0.363501
@@ -746,6 +753,7 @@ stop_id,stop_name,stop_lat,stop_lon
 111000227,"Ctra. Barcelona, 21",39.51355,-0.363056
 5227010210,"Av. Valldigna, 1",39.056481,-0.304511
 5227020103,"C. Félix Rodríguez de la Fuente, 24",39.052268,-0.495609
+17100080207,"Av. Presidente Adolfo Suarez, 1",38.104747,-0.738000
 5106050102,"C. Colonia Segarra, 5",39.817210,-0.232392
 5025210233,Av. Costa Blanca - Pq. Adolfo Suárez front,38.3623900447,-0.4336902324
 5106010107,"C. Corona, 12",39.753616,-0.227925
@@ -759,6 +767,9 @@ stop_id,stop_name,stop_lat,stop_lon
 5025210239,"Av. Villajoyosa, 5",38.3497487892,-0.4722516506
 111100107,"Av. Corts Valencianes, 4",39.504599,-0.36762
 5106010110,Estació Autobusos la Vall d Uixó,39.821473,-0.229276
+17100111107,Av. Golf - C. Melocotonero - Entrenaranjos,38.030694,-0.823743
+17100113103,"Av. Sierra Escalona, 23",37.991817,-0.867121
+17100113204,"Av. Sierra Escalona, 23 front",37.991930,-0.867081
 5025210245,"Av. Maisonnave, 2",38.3435589991,-0.489508
 5025360110,"Av. Alcalde Lorenzo Carbonell, 27 (Politècnic)",38.339029,-0.506900
 5106010109,"Av. Agricultor, 1",39.81697,-0.231714

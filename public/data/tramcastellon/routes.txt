@@ -74,8 +74,11 @@ route_id,agency_id,route_short_name,route_long_name,route_type
 2912998803,2912998251,L2A,L2A_Petrer - Elda - Alacant,3
 2912998804,2912998251,L2B,L2B_Villena - Petrer - Elda - Alacant,3
 2912998805,2912998251,L3A,L3A_Monóver - Novelda - Alacant,3
+2941580351,2937416851,L8,L8_Almoradí - San Fulgencio - Rojales - Hospital de Torrevieja,3
 2912998806,2912998251,L3B,L3B_Novelda - Alacant,3
+2941580352,2937416851,L9,L9_Catral - Albatera - Almoradí - Torrevieja,3
 5025520,2920633051,C52,C52_Busot – El Campello,3
+2941580353,2937416851,L10,L10_Orihuela - San Miguel de Salinas - Pilar de la Horadada,3
 2703103905,2703102101,L341a,L341a_Puebla de Arenoso - Onda,3
 2505855452,2042521951,L410d,L410d_Utiel - Requena - València (por Hospital),3
 2865013651,2865012901,L1,L1_Carcaixent - Alzira - Algemesí,3
@@ -96,6 +99,7 @@ route_id,agency_id,route_short_name,route_long_name,route_type
 2703103903,2703102101,L340c,"L340c_Onda – Castelló de la Plana (por Vila-real y Hospital de la Plana,fins UJI, sense la Salera)",3
 2703103904,2703102101,L340d,"L340d_Onda – Castelló de la Plana (por Vila-real y Hospital de la Plana, fins Estació, sense la Salera)",3
 2913036702,2912998251,L5,L5_La Romana - El Pinós - Monòver - Hospital de Elda,3
+2941580354,2937416851,L11A,L11A_Orihuela - San Miguel de Salinas - Torrevieja,3
 2703103907,2703102101,L342,L342_Ludiente - Onda,3
 2703103908,2703102101,L343a,L343a_Fuentes de Ayódar - Onda,3
 2703103910,2703102101,L344,L344_Alcudia de Veo - Onda,3
@@ -114,8 +118,10 @@ route_id,agency_id,route_short_name,route_long_name,route_type
 2876829802,2876823551,L2,L2_Alberic - Alzira - Hospital de la Ribera,3
 1473879152,1473878501,L251a,L251a_Crevillent - Elx - Alacant (per Nacional),3
 59990020,5999,T2,UJI – Grau – Platja,3
+2941620351,2937416851,L11B,L11B_Orihuela - Torrevieja - Hospital de Torrevieja,3
 2876829803,2876823551,L3A,L3A_Antella - Alzira - Hospital de la Ribera,3
 1473879153,1473878501,L251b,L251b_Parc empresarial - Torrellano - Alacant,3
+2941620352,2937416851,L11C,L11C_Orihuela - Hurchillo - San Miguel de Salinas - Torrevieja,3
 1473879154,1473878501,L252,L252_Crevillent - Alacant (directe),3
 1620431252,1620431001,L710,L710_Alacant - València (directe),3
 1620431253,1620431001,L715,L715_Elx - Elda - Alcoi - València,3
@@ -145,6 +151,7 @@ route_id,agency_id,route_short_name,route_long_name,route_type
 510751,5107,L5A,Borriana - València,3
 2100452953,2044020301,L481a*,L481a*_Castelló de Rugat - Ontinyent (per Otos),3
 2100452954,2044020301,L481b*,L481b*_Castelló de Rugat - Ontinyent (per Bélgida),3
+2941620353,2937416851,L12,L12_Benijófar - Guardamar del Segura (per Ciudad Quesada),3
 2883536255,2883534851,L4B,L4B_La Murada - Benferri - Orihuela - Hospital Vega Baja,3
 2100452957,2044020301,L485a,L485a_La Font de la Figuera – Xàtiva,3
 2100452958,2044020301,L485b,L485b_La Font de la Figuera – Moixent,3
